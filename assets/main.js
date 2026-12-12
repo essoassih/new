@@ -1,5 +1,5 @@
 // Menu mobile
-const toggle = document.querySelector('.nav-toggle');
+const toggle = document.querySelector('.burger');
 const nav = document.getElementById('menu');
 if (toggle && nav) {
   toggle.addEventListener('click', () => {
