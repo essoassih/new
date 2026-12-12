@@ -1,4 +1,4 @@
-# Site web GRM Logistics (grmlogistics.fr)
+# Site web GRM Logistics (grmlogistics.fr), électricité générale
 
 Site statique (HTML, CSS, JavaScript), sans serveur ni base de données, prévu pour être hébergé gratuitement sur **Cloudflare Pages**.
 
@@ -6,7 +6,7 @@ Site statique (HTML, CSS, JavaScript), sans serveur ni base de données, prévu 
 
 | Fichier | Rôle |
 |---|---|
-| `index.html` | Page d'accueil : services, pourquoi nous, à propos, contact |
+| `index.html` | Accueil : prestations électriques, pour qui, engagements, qui sommes-nous, contact |
 | `mentions-legales.html` | Mentions légales (obligatoires en France) |
 | `404.html` | Page « introuvable » |
 | `assets/style.css` | Styles (les couleurs se changent en haut du fichier) |

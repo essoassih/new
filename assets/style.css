@@ -76,7 +76,7 @@ h1, h2, h3 { line-height: 1.15; margin: 0 0 .6em; font-family: "Plus Jakarta San
 .section-title { font-size: clamp(1.6rem, 3.5vw, 2.25rem); color: var(--text); }
 .section-intro { color: var(--muted); max-width: 600px; margin-bottom: 2.5rem; }
 
-.cards { display: grid; gap: 1.5rem; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+.cards { display: grid; gap: 1.5rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); }
 .card {
   background: #fff;
   border: 1px solid #e5e7eb;
@@ -97,6 +97,8 @@ h1, h2, h3 { line-height: 1.15; margin: 0 0 .6em; font-family: "Plus Jakarta San
 .stats li { background: var(--bg-alt); border-radius: var(--radius); padding: 1.25rem 1.5rem; }
 .stats strong { display: block; font-size: 1.8rem; color: var(--primary); font-family: "Plus Jakarta Sans", Inter, sans-serif; }
 .stats span { color: var(--muted); }
+
+.small { font-size: .9rem; color: var(--muted); }
 
 /* Contact */
 .contact { display: grid; gap: 3rem; grid-template-columns: 1fr 1.2fr; }
@@ -137,3 +139,4 @@ h1, h2, h3 { line-height: 1.15; margin: 0 0 .6em; font-family: "Plus Jakarta San
   .nav.open { display: flex; }
   .about, .contact { grid-template-columns: 1fr; }
 }
+.section-alt .stats li { background: #fff; }
