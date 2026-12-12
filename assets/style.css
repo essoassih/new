@@ -169,6 +169,12 @@ p { margin: 0 0 1em; }
 .contact { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr); gap: 4rem; }
 .big-tel { display: inline-block; margin: .5rem 0 1.5rem; font: 700 clamp(2rem, 4vw, 2.75rem)/1 var(--display); color: var(--ink); text-decoration: none; border-bottom: 4px solid var(--orange); }
 .contact-info ul { list-style: none; padding: 0; margin: 0; display: grid; gap: .4rem; color: var(--muted); }
+.map { position: relative; margin-top: 1.75rem; height: 240px; border-radius: 6px; overflow: hidden; background: var(--steel); border: 1px solid var(--steel-2); }
+.map iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.map-fallback { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .5rem; text-align: center; color: var(--ink); text-decoration: none; font-weight: 500;
+  background: repeating-linear-gradient(0deg, transparent 0 38px, #dde1e6 38px 40px), repeating-linear-gradient(90deg, transparent 0 58px, #dde1e6 58px 60px), var(--steel); }
+.map-fallback svg { width: 40px; height: 40px; fill: var(--orange); stroke: var(--white); stroke-width: 1.5; }
+.map-btn { margin-top: 1rem; }
 .form { display: grid; gap: 1.1rem; padding: 2rem; background: var(--steel); border-radius: 6px; }
 .two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.1rem; }
 .form label { display: grid; gap: .35rem; font-weight: 600; font-size: .95rem; }
