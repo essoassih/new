@@ -11,7 +11,7 @@ Site statique (HTML, CSS, JavaScript), sans serveur ni base de données, prévu 
 | `404.html` | Page « introuvable » |
 | `assets/style.css` | Styles (les couleurs se changent en haut du fichier) |
 | `assets/main.js` | Menu mobile et formulaire de contact |
-| `assets/logo.png`, `assets/favicon.png`, `assets/apple-touch-icon.png` | Logo et icônes |
+| `assets/logo.svg`, `assets/favicon.svg`, `assets/apple-touch-icon.png` | Logo (vectoriel) et icônes |
 
 Tout ce qui doit être remplacé est marqué `À REMPLACER`, `À COMPLÉTER` ou entre crochets `[...]`.
 
