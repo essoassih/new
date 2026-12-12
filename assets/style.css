@@ -58,7 +58,7 @@ p { margin: 0 0 1em; }
   align-self: center;
   padding: 4rem 3rem 4rem max(1.25rem, calc((100vw - var(--wrap)) / 2));
 }
-.hero h1 { font-size: clamp(2.3rem, 4.4vw, 3.6rem); max-width: 18ch; }
+.hero h1 { font-size: clamp(2.5rem, 5vw, 4rem); max-width: 14ch; }
 .nw { white-space: nowrap; }
 .lead { font-size: 1.2rem; color: var(--muted); max-width: 34rem; }
 .actions { display: flex; flex-wrap: wrap; gap: .75rem; margin: 2rem 0 1.25rem; }
