@@ -88,7 +88,7 @@ p { margin: 0 0 1em; }
 .breaker {
   position: relative; display: flex; flex-direction: column; align-items: center;
   background: #fafbfc; border: 1px solid #c3c9d0; border-radius: 3px;
-  padding: 14px 6px 0; height: 124px;
+  padding: 14px 6px 0; height: 150px;
   text-decoration: none; color: var(--ink);
 }
 .breaker .lever {
@@ -99,6 +99,8 @@ p { margin: 0 0 1em; }
   transition: transform .18s ease;
 }
 .breaker .test { position: absolute; right: 9px; top: 16px; width: 12px; height: 12px; border-radius: 50%; background: #c9ced5; transition: background .18s ease, box-shadow .18s ease; }
+.breaker .ico { width: 30px; height: 30px; margin-top: 14px; fill: none; stroke: #4f5864; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; color: #4f5864; transition: stroke .18s ease, color .18s ease; }
+.breaker:hover .ico, .breaker:focus-visible .ico { stroke: var(--orange-ink); color: var(--orange-ink); }
 .breaker .tag {
   margin-top: auto; width: calc(100% + 12px); padding: 5px 2px;
   background: var(--white); border-top: 1px solid #c3c9d0;
@@ -218,7 +220,10 @@ p { margin: 0 0 1em; }
   body { font-size: 16px; }
   .clients dl, .steps, .two, .it-list { grid-template-columns: minmax(0, 1fr); }
   .panel { padding: .75rem .75rem .25rem; border-width: 6px; }
-  .breaker { height: 112px; }
-  .breaker .tag { font-size: .7rem; }
+  .breaker { height: 136px; }
+  .breaker .ico { margin-top: 12px; }
+  .breaker .ico { width: 30px; height: 30px; margin-top: 14px; fill: none; stroke: #4f5864; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; color: #4f5864; transition: stroke .18s ease, color .18s ease; }
+.breaker:hover .ico, .breaker:focus-visible .ico { stroke: var(--orange-ink); color: var(--orange-ink); }
+.breaker .tag { font-size: .7rem; }
   .form { padding: 1.25rem; }
 }
