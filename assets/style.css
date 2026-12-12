@@ -60,6 +60,8 @@ p { margin: 0 0 1em; }
 }
 .hero h1 { font-size: clamp(2.5rem, 5vw, 4rem); max-width: 14ch; }
 .nw { white-space: nowrap; }
+.badge { display: inline-flex; align-items: center; gap: .5rem; margin: 0 0 1.25rem; padding: .35rem .85rem .35rem .65rem; border: 1px solid var(--steel-2); border-radius: 999px; font-weight: 600; font-size: .95rem; color: var(--ink); background: var(--white); }
+.badge svg { width: 18px; height: 18px; fill: none; stroke: var(--orange-ink); stroke-width: 1.8; }
 .lead { font-size: 1.2rem; color: var(--muted); max-width: 34rem; }
 .actions { display: flex; flex-wrap: wrap; gap: .75rem; margin: 2rem 0 1.25rem; }
 .actions .btn:first-child { background: var(--orange); border-color: var(--orange); color: var(--ink); }
@@ -165,6 +167,17 @@ p { margin: 0 0 1em; }
 .domain li::before { content: ""; position: absolute; left: 0; top: .85em; width: 6px; height: 6px; background: var(--orange); }
 .domain:target h3 { color: var(--orange-ink); }
 
+/* FAQ */
+.faq { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2.2fr); gap: 2rem; align-items: start; }
+.faq-list { border-top: 2px solid var(--ink); }
+.faq details { border-bottom: 1px solid var(--steel-2); }
+.faq summary { cursor: pointer; list-style: none; padding: 1.1rem 2.5rem 1.1rem 0; position: relative; font-family: var(--display); font-weight: 600; font-size: 1.2rem; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; position: absolute; right: .25rem; top: 1rem; font: 400 1.6rem/1 var(--text); color: var(--orange-ink); }
+.faq details[open] summary::after { content: "−"; }
+.faq summary:hover { color: var(--orange-ink); }
+.faq details p { margin: 0 0 1.2rem; color: var(--muted); max-width: 44rem; }
+
 /* Contact */
 .contact { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr); gap: 4rem; }
 .big-tel { display: inline-block; margin: .5rem 0 1.5rem; font: 700 clamp(2rem, 4vw, 2.75rem)/1 var(--display); color: var(--ink); text-decoration: none; border-bottom: 4px solid var(--orange); }
@@ -209,7 +222,7 @@ p { margin: 0 0 1em; }
 @media (max-width: 960px) {
   .hero { grid-template-columns: minmax(0, 1fr); min-height: 0; }
   .hero-text { padding: 3rem 1.25rem 2.5rem; }
-  .services, .company, .contact, .clients, .it, .domain { grid-template-columns: minmax(0, 1fr); gap: 2rem; }
+  .services, .company, .contact, .clients, .it, .domain, .faq { grid-template-columns: minmax(0, 1fr); gap: 2rem; }
   .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 860px) {
