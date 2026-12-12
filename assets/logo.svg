@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="180" height="40" viewBox="0 0 180 40" role="img" aria-label="GRM Logistics">
-  <!-- Logo provisoire : à remplacer par le vrai logo -->
-  <rect x="0" y="4" width="32" height="32" rx="7" fill="#0b3d91"/>
-  <path d="M8 24h11v-8H8zM19 18h4l3 3v3h-7z" fill="#f59e0b"/>
+  <!-- Logo provisoire (l ancien logo n est pas archivé) : à remplacer par le vrai logo -->
+  <rect x="0" y="4" width="32" height="32" rx="7" fill="#ee7a24"/>
+  <path d="M8 24h11v-8H8zM19 18h4l3 3v3h-7z" fill="#ffcd57"/>
   <circle cx="12" cy="26" r="2.2" fill="#fff"/><circle cx="23" cy="26" r="2.2" fill="#fff"/>
-  <text x="40" y="27" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="19" font-weight="800" fill="#0b3d91">GRM</text>
-  <text x="90" y="27" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="19" font-weight="500" fill="#1f2937">Logistics</text>
+  <text x="40" y="27" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="19" font-weight="800" fill="#ee7a24">GRM</text>
+  <text x="90" y="27" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="19" font-weight="500" fill="#1e293b">Logistics</text>
 </svg>
