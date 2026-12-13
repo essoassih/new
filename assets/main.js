@@ -7,6 +7,15 @@ if (toggle && nav) {
     toggle.setAttribute('aria-expanded', String(open));
     toggle.setAttribute('aria-label', open ? 'Fermer le menu' : 'Ouvrir le menu');
   });
+  // Échap referme le menu et rend le focus au bouton
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && nav.classList.contains('open')) {
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded', 'false');
+      toggle.setAttribute('aria-label', 'Ouvrir le menu');
+      toggle.focus();
+    }
+  });
   nav.querySelectorAll('a').forEach((a) =>
     a.addEventListener('click', () => {
       nav.classList.remove('open');

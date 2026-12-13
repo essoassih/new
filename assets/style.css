@@ -16,13 +16,17 @@
 *, *::before, *::after { box-sizing: border-box; min-width: 0; }
 html { scroll-padding-top: 96px; }
 @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
-body { margin: 0; font: 17px/1.6 var(--text); color: var(--ink); background: var(--white); overflow-x: clip; }
+body { margin: 0; font: 17px/1.6 var(--text); color: var(--ink); background: var(--white); overflow-x: clip; overflow-wrap: break-word; font-size-adjust: from-font; }
+:where(a[href^="mailto:"]) { overflow-wrap: anywhere; }
 img { display: block; max-width: 100%; height: auto; }
 a { color: var(--orange-ink); text-underline-offset: 3px; }
 h1, h2, h3 { font-family: var(--display); font-weight: 700; line-height: 1.08; margin: 0 0 .5em; letter-spacing: -.01em; }
 h2 { font-size: clamp(2rem, 4vw, 2.75rem); }
 h3 { font-size: 1.35rem; font-weight: 600; }
 p { margin: 0 0 1em; }
+/* Modern Web Guidance : titres équilibrés, pas de mot seul en fin de paragraphe */
+h1, h2, h3, .faq summary { text-wrap: balance; }
+p, li, dd { text-wrap: pretty; }
 :focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
 
 .wrap { width: min(100% - 2.5rem, var(--wrap)); margin-inline: auto; }
@@ -190,6 +194,18 @@ p { margin: 0 0 1em; }
 .faq details[open] summary::after { content: "−"; }
 .faq summary:hover { color: var(--orange-ink); }
 .faq details p { margin: 0 0 1.2rem; color: var(--muted); max-width: 44rem; }
+/* Ouverture douce des réponses (amélioration progressive) */
+.faq details::details-content { interpolate-size: allow-keywords; overflow: clip; contain: layout; }
+.faq details:not([open])::details-content { block-size: 0; }
+@media (prefers-reduced-motion: no-preference) {
+  .faq details::details-content { transition: block-size .3s ease-in-out, content-visibility .3s ease-in-out; transition-behavior: allow-discrete; }
+}
+/* Cibles tactiles d'au moins 44 px sur écran tactile */
+@media (pointer: coarse) {
+  .burger { min-inline-size: 44px; min-block-size: 44px; }
+  .menu a { min-block-size: 44px; display: inline-flex; align-items: center; }
+  .faq summary { min-block-size: 44px; }
+}
 
 /* Contact */
 .contact { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr); gap: 4rem; }
