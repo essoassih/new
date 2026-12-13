@@ -44,6 +44,8 @@ p { margin: 0 0 1em; }
 
 /* En-tête */
 .top { position: sticky; top: 0; z-index: 10; background: var(--white); border-bottom: 1px solid var(--steel-2); }
+.logo { flex: none; display: block; line-height: 0; }
+.logo img { width: 220px; max-width: 55vw; height: auto; }
 .top-in { display: flex; align-items: center; justify-content: space-between; height: 84px; }
 .menu { display: flex; align-items: center; gap: 1.75rem; }
 .menu a { color: var(--ink); text-decoration: none; font-weight: 500; }
@@ -212,6 +214,7 @@ p { margin: 0 0 1em; }
 .legal h1 { font-size: clamp(2.2rem, 5vw, 3rem); }
 .legal h2 { font-size: 1.5rem; margin-top: 2rem; }
 .site-header { border-bottom: 1px solid var(--steel-2); }
+.header-inner .logo img { width: 220px; max-width: 55vw; height: auto; }
 .header-inner { display: flex; align-items: center; justify-content: space-between; height: 84px; }
 .btn-small { min-height: 40px; padding: .4rem 1rem; font-size: .95rem; }
 .site-footer { border-top: 1px solid var(--steel-2); padding: 1.5rem 0; font-size: .9rem; color: var(--muted); }
