@@ -53,6 +53,10 @@ p { margin: 0 0 1em; }
 .menu .tel { font-family: var(--display); font-weight: 700; font-size: 1.2rem; padding: .35rem .9rem; border: 2px solid var(--orange); border-radius: 4px; }
 .burger { display: none; background: none; border: 0; padding: 10px; cursor: pointer; }
 .burger span { display: block; width: 24px; height: 2px; margin: 5px 0; background: var(--ink); }
+.burger span { transition: transform .2s ease, opacity .2s ease; }
+.burger[aria-expanded="true"] span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+.burger[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
+.burger[aria-expanded="true"] span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
 
 /* Accueil : texte à gauche, tableau électrique sur l'aplat orange à droite */
 .hero { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); min-height: min(640px, calc(100vh - 84px)); }
