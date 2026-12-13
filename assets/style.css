@@ -252,16 +252,50 @@ p { margin: 0 0 1em; }
   .menu.open { display: flex; }
 }
 @media (max-width: 560px) {
-  .service ul, .domain ul { columns: 1; }
   body { font-size: 16px; }
-  .clients dl, .steps, .two, .it-list { grid-template-columns: minmax(0, 1fr); }
+  .block { padding: 3.25rem 0; }
+  h2 { font-size: 2.05rem; }
+  .intro { font-size: 1.05rem; }
+
+  /* Accueil */
+  .hero-text { padding: 2.25rem 1.25rem 2.25rem; }
+  .hero h1 { font-size: 2.4rem; max-width: none; }
+  .lead { font-size: 1.05rem; }
+  .actions { flex-direction: column; gap: .6rem; margin: 1.75rem 0 1rem; }
+  .actions .btn { width: 100%; justify-content: center; text-align: center; }
+  .promise { font-size: .9rem; }
+  .hero-panel { padding: 2.25rem 1.25rem 2rem; }
   .panel { padding: .75rem .75rem .25rem; border-width: 6px; }
-  .breaker { height: 136px; }
-  .breaker .ico { margin-top: 12px; }
-  .breaker .ico { width: 30px; height: 30px; margin-top: 14px; fill: none; stroke: #4f5864; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; color: #4f5864; transition: stroke .18s ease, color .18s ease; }
-.breaker:hover .ico, .breaker:focus-visible .ico { stroke: var(--orange-ink); color: var(--orange-ink); }
-.breaker .tag { font-size: .7rem; }
-  .form { padding: 1.25rem; }
+  .panel-row { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; padding: 10px 6px 8px; background-position: center 46px; }
+  .breaker { height: 122px; padding-top: 10px; }
+  .breaker .lever { width: 20px; height: 40px; }
+  .breaker .test { top: 10px; right: 7px; width: 10px; height: 10px; }
+  .breaker .ico { width: 26px; height: 26px; margin-top: 12px; }
+  .breaker .tag { font-size: .7rem; }
+  .panel-note { text-align: center; font-size: .9rem; }
+
+  /* Domaines */
+  .domains { gap: 3rem; margin-top: 2rem; }
+  .domain { gap: 1.25rem; }
+  .domain-media { aspect-ratio: 3 / 2; border-radius: 12px; }
+  .domain-head h3 { font-size: 1.6rem; }
+  .domain-head p { margin-bottom: 1.1rem; }
+  .domain-body { border-top: 0; padding-top: 0; }
+  .domain ul { columns: auto; display: flex; flex-wrap: wrap; gap: .45rem; }
+  .domain li { padding: .4rem .75rem; background: var(--steel); border-radius: 8px; font-size: .92rem; line-height: 1.35; }
+  .domain li::before { display: none; }
+  .service ul { columns: 1; }
+
+  /* Pour qui, étapes */
+  .clients dl, .steps, .two, .it-list { grid-template-columns: minmax(0, 1fr); }
+  .steps { gap: .75rem; }
+  .steps li { border-top: 0; border-left: 4px solid var(--orange); background: var(--steel); border-radius: 0 10px 10px 0; padding: 1rem 1.1rem; }
+  .steps li::before { font-size: 1.8rem; margin-bottom: .35rem; }
+
+  /* FAQ, contact */
+  .faq summary { font-size: 1rem; }
+  .contact .btn, .form .btn { width: 100%; justify-content: center; justify-self: stretch; }
+  .form { padding: 1.25rem; border-radius: 12px; }
 }
 
 @media (max-width: 560px) {
