@@ -45,7 +45,7 @@ p { margin: 0 0 1em; }
 /* En-tête */
 .top { position: sticky; top: 0; z-index: 10; background: var(--white); border-bottom: 1px solid var(--steel-2); }
 .logo { flex: none; display: block; line-height: 0; }
-.logo img { width: 220px; max-width: 55vw; height: auto; }
+.logo img { width: 150px; max-width: 40vw; height: auto; }
 .top-in { display: flex; align-items: center; justify-content: space-between; height: 84px; }
 .menu { display: flex; align-items: center; gap: 1.75rem; }
 .menu a { color: var(--ink); text-decoration: none; font-weight: 500; }
@@ -214,7 +214,7 @@ p { margin: 0 0 1em; }
 .legal h1 { font-size: clamp(2.2rem, 5vw, 3rem); }
 .legal h2 { font-size: 1.5rem; margin-top: 2rem; }
 .site-header { border-bottom: 1px solid var(--steel-2); }
-.header-inner .logo img { width: 220px; max-width: 55vw; height: auto; }
+.header-inner .logo img { width: 150px; max-width: 40vw; height: auto; }
 .header-inner { display: flex; align-items: center; justify-content: space-between; height: 84px; }
 .btn-small { min-height: 40px; padding: .4rem 1rem; font-size: .95rem; }
 .site-footer { border-top: 1px solid var(--steel-2); padding: 1.5rem 0; font-size: .9rem; color: var(--muted); }
@@ -248,4 +248,8 @@ p { margin: 0 0 1em; }
 .breaker:hover .ico, .breaker:focus-visible .ico { stroke: var(--orange-ink); color: var(--orange-ink); }
 .breaker .tag { font-size: .7rem; }
   .form { padding: 1.25rem; }
+}
+
+@media (max-width: 560px) {
+  .logo img, .header-inner .logo img { width: 120px; }
 }
