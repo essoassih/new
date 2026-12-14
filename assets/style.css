@@ -183,7 +183,16 @@ p, li, dd { text-wrap: pretty; }
 .domain .label { font-weight: 600; font-size: .8rem; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); margin: 0 0 .6rem; }
 .domain ul { list-style: none; margin: 0; padding: 0; columns: 2; column-gap: 2rem; }
 .domain li { break-inside: avoid; padding: .3rem 0 .3rem 1rem; position: relative; line-height: 1.45; }
-.domain li::before { content: ""; position: absolute; left: 0; top: .95em; width: 6px; height: 6px; background: var(--orange); }
+.domain li::before { content: ""; position: absolute; left: .6rem; top: 1.05em; width: 6px; height: 6px; background: #1d5fc0; transition: background .2s ease; }
+/* Prestations : bleu du logo, effet de zoom au survol */
+.domain .label { color: #1d5fc0; }
+.domain-body { border-top-color: rgba(29, 95, 192, .25); }
+.domain li { padding: .35rem .6rem .35rem 1.6rem; margin: 0 0 .25rem; border-radius: 8px; color: #12305f; transform-origin: left center; transition: transform .2s ease, background-color .2s ease, color .2s ease, box-shadow .2s ease; }
+@media (hover: hover) {
+  .domain li:hover { transform: scale(1.06); background: #1d5fc0; color: #fff; box-shadow: 0 8px 18px -10px rgba(18, 48, 95, .6); }
+  .domain li:hover::before { background: #fff; }
+}
+@media (prefers-reduced-motion: reduce) { .domain li { transition: background-color .2s ease, color .2s ease; } .domain li:hover { transform: none; } }
 .domain:target h3 { color: var(--orange-ink); }
 
 /* FAQ */
@@ -300,7 +309,7 @@ p, li, dd { text-wrap: pretty; }
   .domain-head p { margin-bottom: 1.1rem; }
   .domain-body { border-top: 0; padding-top: 0; }
   .domain ul { columns: auto; display: flex; flex-wrap: wrap; gap: .45rem; }
-  .domain li { padding: .4rem .75rem; background: var(--steel); border-radius: 8px; font-size: .92rem; line-height: 1.35; }
+  .domain li { padding: .4rem .75rem; margin: 0; background: #e8eff9; color: #12305f; border-radius: 8px; font-size: .92rem; line-height: 1.35; }
   .domain li::before { display: none; }
   .service ul { columns: 1; }
 
