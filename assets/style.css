@@ -185,9 +185,9 @@ p, li, dd { text-wrap: pretty; }
 .domain li { break-inside: avoid; padding: .3rem 0 .3rem 1rem; position: relative; line-height: 1.45; }
 .domain li::before { content: ""; position: absolute; left: .6rem; top: 1.05em; width: 6px; height: 6px; background: #1d5fc0; transition: background .2s ease; }
 /* Prestations : bleu du logo, effet de zoom au survol */
-.domain .label { color: #1d5fc0; }
+.domain .label { color: #1d5fc0; font-family: var(--display); font-weight: 700; font-size: 1.25rem; letter-spacing: .1em; margin-bottom: .8rem; }
 .domain-body { border-top-color: rgba(29, 95, 192, .25); }
-.domain li { padding: .35rem .6rem .35rem 1.6rem; margin: 0 0 .25rem; border-radius: 8px; color: #12305f; transform-origin: left center; transition: transform .2s ease, background-color .2s ease, color .2s ease, box-shadow .2s ease; }
+.domain li { padding: .35rem .6rem .35rem 1.6rem; margin: 0 0 .25rem; border-radius: 8px; color: #12305f; font-weight: 500; transform-origin: left center; transition: transform .2s ease, background-color .2s ease, color .2s ease, box-shadow .2s ease; }
 @media (hover: hover) {
   .domain li:hover { transform: scale(1.06); background: #1d5fc0; color: #fff; box-shadow: 0 8px 18px -10px rgba(18, 48, 95, .6); }
   .domain li:hover::before { background: #fff; }
