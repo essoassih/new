@@ -330,3 +330,6 @@ p, li, dd { text-wrap: pretty; }
 @media (max-width: 560px) {
   .logo img, .header-inner .logo img { width: 132px; }
 }
+/* Logo de Noël (temporaire) */
+.logo img.logo-noel, .header-inner .logo img.logo-noel { width: 220px; max-width: 55vw; }
+@media (max-width: 560px) { .logo img.logo-noel, .header-inner .logo img.logo-noel { width: 170px; } }
