@@ -1,6 +1,6 @@
 # Site web GRM Logistics (grmlogistics.fr), électricité générale
 
-Site statique (HTML, CSS, JavaScript), sans serveur ni base de données, prévu pour être hébergé gratuitement sur **Cloudflare Pages**.
+Site statique (HTML, CSS, JavaScript), sans serveur ni base de données, hébergé gratuitement sur **GitHub Pages**.
 
 ## Structure
 
@@ -21,23 +21,20 @@ Le formulaire de contact ouvre la messagerie du visiteur avec la demande pré-re
 
 Ouvrir `index.html` dans un navigateur.
 
-## Mise en ligne sur Cloudflare Pages
+## Mise en ligne : GitHub Pages + domaine chez Hostinger
 
-1. Se connecter sur https://dash.cloudflare.com (créer un compte gratuit si besoin).
-2. Menu **Workers & Pages** > **Create** > onglet **Pages** > **Connect to Git**.
-3. Autoriser GitHub et choisir le dépôt `grmlogistics-site`.
-4. Réglages du build :
-   - Framework preset : **None**
-   - Build command : *(laisser vide)*
-   - Build output directory : `/`
-5. **Save and Deploy**. Le site est en ligne sur une adresse `grmlogistics-site.pages.dev`.
-6. Dans le projet Pages : **Custom domains** > **Set up a custom domain** > saisir `grmlogistics.fr`, puis recommencer avec `www.grmlogistics.fr`.
-   - Si le domaine est chez Cloudflare (Registrar ou DNS), les enregistrements sont créés automatiquement.
-   - Si le domaine est chez OVH ou Gandi, le plus simple est d'ajouter le domaine à Cloudflare (**Add a site**, offre Free) et de remplacer les serveurs DNS chez OVH/Gandi par ceux indiqués par Cloudflare.
-7. Le certificat HTTPS est fourni automatiquement en quelques minutes.
+Le site est servi par **GitHub Pages** (gratuit, mis à jour à chaque envoi sur `main`). Le domaine `grmlogistics.fr` et ses DNS restent chez **Hostinger**.
 
-Ensuite, chaque modification envoyée sur la branche `main` du dépôt met le site à jour automatiquement.
+1. GitHub > dépôt `essoassih/new` > **Settings** > **Pages** :
+   - Source : **Deploy from a branch**, branche `main`, dossier `/ (root)`.
+   - Custom domain : `grmlogistics.fr` > **Save** (le fichier `CNAME` du dépôt contient déjà ce nom).
+2. Hostinger > **Domaines** > `grmlogistics.fr` > **DNS / Serveurs de noms** > **Enregistrements DNS** :
+   - Supprimer l'enregistrement **A** `@` existant (page de parking Hostinger) et tout enregistrement **AAAA** `@`.
+   - Ajouter 4 enregistrements **A**, nom `@`, TTL 3600 : `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`.
+   - Remplacer l'enregistrement **CNAME** `www` par : nom `www`, cible `essoassih.github.io`.
+   - Ne pas toucher aux enregistrements **MX**, **TXT** (SPF, DKIM) et aux CNAME `autodiscover` / `autoconfig` : ils servent à l'e-mail.
+3. Attendre la propagation (de quelques minutes à quelques heures), puis dans **Settings** > **Pages** cocher **Enforce HTTPS**.
 
 ## Email professionnel
 
-Avec le domaine sur Cloudflare : **Email** > **Email Routing** pour rediriger `contact@grmlogistics.fr` vers une boîte existante (gratuit). Pour une vraie boîte d'envoi, Zoho Mail ou Google Workspace.
+Boîte `contact@grmlogistics.fr` chez Hostinger (Hostinger Email). Hostinger crée lui-même les enregistrements MX, SPF et DKIM dans la même zone DNS, sans conflit avec ceux du site.
